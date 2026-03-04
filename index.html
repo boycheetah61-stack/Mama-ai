@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interface | Ultra Advanced</title>
+    <style>
+        :root {
+            --primary-cyan: #00f2ff;
+            --bg-dark: #0a0b10;
+            --card-bg: #161b22;
+            --text-main: #e6edf3;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary-cyan);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .status-badge {
+            background: rgba(0, 242, 255, 0.1);
+            color: var(--primary-cyan);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        code {
+            background: #000;
+            display: block;
+            padding: 15px;
+            border-radius: 5px;
+            color: #d1d5db;
+            overflow-x: auto;
+            border-left: 4px solid var(--primary-cyan);
+        }
+
+        .btn-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            background: transparent;
+            color: var(--primary-cyan);
+            border: 1px solid var(--primary-cyan);
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: var(--primary-cyan);
+            color: var(--bg-dark);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>SYSTEM INTERFACE <span class="status-badge">Online</span></h1>
+    </header>
+
+    <div class="card">
+        <h3>Core Logic: API Integration</h3>
+        <p>Current configuration for secure data fetching:</p>
+        <code>
+            // Secure API Call Logic<br>
+            const API_KEY = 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;<br><br>
+            async function fetchData(endpoint) {<br>
+            &nbsp;&nbsp;const response = await fetch(endpoint, {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;headers: { 'Authorization': `Bearer ${API_KEY}` }<br>
+            &nbsp;&nbsp;});<br>
+            &nbsp;&nbsp;return await response.json();<br>
+            }
+        </code>
+    </div>
+
+    <div class="card">
+        <h3>Mode Selector</h3>
+        <div class="btn-group">
+            <button onclick="setMode('DEV')">DEV MODE</button>
+            <button onclick="setMode('CREATOR')">CREATOR MODE</button>
+            <button onclick="setMode('HACK')">HACK MODE</button>
+            <button onclick="setMode('STUDY')">STUDY MODE</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function setMode(mode) {
+        console.log(`System switching to ${mode} mode...`);
+        alert(`Switching to ${mode} MODE: Strategy adjusted.`);
+    }
+</script>
+
+</body>
+</html>
